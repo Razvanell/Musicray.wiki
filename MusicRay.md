@@ -1,5 +1,5 @@
 Home Page
-<img width="1280" height="764" alt="image" src="https://github.com/user-attachments/assets/c2dfcc05-82fa-448c-a71b-a81f32e0ebf4" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b312d39a-a5ca-4f3c-a7fc-036332760595" />
 
 Track Page
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c0d80474-4c92-44c9-bbc5-b94a73d2dd8e" />
